@@ -1,0 +1,27 @@
+{
+  "project": "HuffPost News Text Classification",
+  "best_model": "TF-IDF + LinearSVC",
+  "categories": [
+    "BUSINESS",
+    "ENTERTAINMENT",
+    "POLITICS",
+    "SCIENCE",
+    "SPORTS",
+    "TECH"
+  ],
+  "category_zh": {
+    "BUSINESS": "财经",
+    "ENTERTAINMENT": "娱乐",
+    "POLITICS": "政治",
+    "SCIENCE": "科学",
+    "SPORTS": "体育",
+    "TECH": "科技"
+  },
+  "random_state": 42,
+  "train_size": 9553,
+  "test_size": 2389,
+  "test_accuracy": 0.806614,
+  "test_macro_f1": 0.806687,
+  "feature_input": "cleaned title + description",
+  "data_file": "news_data.csv"
+}
